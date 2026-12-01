@@ -1,0 +1,17 @@
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+*.out
+
+# 编辑器
+.vscode/
+.vs/
+*.swp
+*.swo
